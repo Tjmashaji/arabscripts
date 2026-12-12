@@ -5,8 +5,10 @@
 name: auto-parts-backup
 
 on:
-  schedule:
-    - cron: "15 0 * * *" # 03:15 بتوقيت الرياض
+  # التشغيل اليومي موقوف لين تنضاف SUPABASE_DB_URL وBACKUP_PASSPHRASE في أسرار المستودع.
+  # لإرجاعه احذف علامة # من السطرين:
+  # schedule:
+  #   - cron: "15 0 * * *" # 03:15 بتوقيت الرياض
   workflow_dispatch:
 
 permissions:
